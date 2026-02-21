@@ -1,4 +1,4 @@
-# 📊 Global Superstore Sales Dashboard (Tableau)
+# 📊 Global Superstore Sales Dashboard
 
 ## 🔍 Project Overview
 This project analyzes 4 years of global retail sales data using Tableau.
